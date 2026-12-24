@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b4f3a">
+<title>ذكرى</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="top-pattern"></div>
+    <div class="top-row">
+      <button id="back" class="icon-btn" aria-label="back" hidden>›</button>
+      <div class="brand"><img src="icon.png" alt=""><div><h1 id="title">ذكرى</h1><p id="subtitle"></p></div></div>
+      <button id="langbtn" class="icon-btn small" aria-label="lang">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="screen">
+      <div class="next-card" id="nextCard">
+        <div class="nc-label" id="ncLabel">الصلاة القادمة</div>
+        <div class="nc-name" id="ncName">--</div>
+        <div class="nc-count" id="ncCount">--:--:--</div>
+        <div class="nc-time" id="ncTime"></div>
+        <div class="nc-date" id="ncDate"></div>
+      </div>
+      <div class="times-row" id="timesRow"></div>
+      <div class="enable" id="enableLoc" hidden>
+        <p id="enableTxt">حدد مدينتك عشان تظهر مواقيت الصلاة وتوصلك التنبيهات</p>
+        <button class="btn gold" id="enableBtn">📍 تحديد الموقع</button>
+      </div>
+      <div id="dash"></div>
+      <div class="grid" id="grid"></div>
+      <div class="foot" id="homeFoot"></div>
+    </section>
+    <section id="feed" class="screen" hidden></section>
+  </main>
+
+  <div id="chips" class="chips" hidden></div>
+  <form id="composer" autocomplete="off" hidden>
+    <button type="button" id="mic" class="icon-btn mic" aria-label="mic">🎙</button>
+    <input id="msg" type="text" placeholder="اكتب هنا..." enterkeyhint="send">
+    <button type="submit" id="sendBtn" class="icon-btn send" aria-label="send">➤</button>
+  </form>
+
+  <nav id="nav">
+    <button data-go="home"><i>🏠</i><span>الرئيسية</span></button>
+    <button data-go="times"><i>🕌</i><span>المواقيت</span></button>
+    <button data-go="q:menu"><i>📖</i><span>المصحف</span></button>
+    <button data-go="adhkarmenu"><i>📿</i><span>الأذكار</span></button>
+    <button data-go="more"><i>☰</i><span>المزيد</span></button>
+  </nav>
+</div>
+
+<div id="splash">
+  <div class="sp-pattern"></div>
+  <div class="sp-inner">
+    <img src="icon.png" class="sp-logo" alt="">
+    <h1 class="sp-title">ذكرى</h1>
+    <p class="sp-bism">بسم الله الرحمن الرحيم</p>
+    <div class="sp-line"></div>
+    <p class="sp-by">تطوير</p>
+    <p class="sp-dev">المهندس يوسف حسن</p>
+    <p class="sp-sub">صدقة جارية 🤍</p>
+    <button id="spStart" class="btn gold big" hidden>ابدأ</button>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>
