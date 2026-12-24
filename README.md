@@ -1,3 +1,19 @@
+# ذكرى — Zikra
+
+تطبيق أذكار إسلامي عربي: المصحف الشريف، السبحة، الأذكار اليومية، مواقيت الصلاة، وبوت تلجرام للتذكير.
+An Arabic Islamic adhkar app: Quran, tasbih, daily adhkar, prayer times, and a Telegram reminder bot.
+
+**نسخة الويب | Live web app:** https://youssefhassan885.github.io/zikra/
+
+## صور من التطبيق | Screenshots
+
+| شاشة البداية | الرئيسية | المصحف |
+|---|---|---|
+| ![البداية](zikra-splash.png) | ![الرئيسية](zikra-home.png) | ![المصحف](zikra-quran.png) |
+
+![الأذكار](zikra-adhkar.png)
+
+---
 # ذكرى — كود المشروع الكامل
 
 الزيب فيه نسختين من الكود:
