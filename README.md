@@ -16,12 +16,12 @@ An Arabic Islamic adhkar app: Quran, tasbih, daily adhkar, prayer times, and a T
 ---
 # ذكرى — كود المشروع الكامل
 
-الزيب فيه نسختين من الكود:
+ZIP فيه نسختين من الكود:
 
 - `zikra/` — تطبيق الأندرويد (واجهة الويب + مشروع Capacitor + مشروع أندرويد).
 - `adhkar-bot/` — سيرفر الباك إند (Vercel + بوت تلجرام + لوحة الأدمن).
 
-مفيش أي مفتاح أو توكن أو كلمة سر أو ملف توقيع جوه الزيب. كل الأسرار بتتحدد عند البناء أو عند النشر عن طريق متغيرات البيئة.
+مفيش أي مفتاح أو توكن أو كلمة سر أو ملف توقيع جوه ZIP. كل الأسرار بتتحدد عند البناء أو عند النشر عن طريق متغيرات البيئة.
 
 ---
 
@@ -64,7 +64,7 @@ export ZK_PW='كلمة-سر-المفتاح'
 sdk.dir=/path/to/Android/Sdk
 ```
 
-(ملف `local.properties` مش موجود جوه الزيب لأنه بيختلف من جهاز لجهاز.)
+(ملف `local.properties` مش موجود جوه ZIP لأنه بيختلف من جهاز لجهاز.)
 
 بعد كده:
 
@@ -153,7 +153,7 @@ BOT_TOKEN=... WEBHOOK_SECRET=... APP_URL=https://your-project.vercel.app node sc
 
 ---
 
-## 3) إيه اللي مش موجود في الزيب وليه
+## 3) إيه اللي مش موجود في ZIP وليه
 
 - `node_modules` في المشروعين — بيتعمل `npm install` وخلاص.
 - مخرجات البناء: `android/app/build`, `android/.gradle`, `android/capacitor-cordova-android-plugins/build` — كلها بتتولد من جديد.
