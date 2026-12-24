@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ذكرى</string>
+    <string name="title_activity_main">ذكرى</string>
+    <string name="package_name">app.zikra.adhkar</string>
+    <string name="custom_url_scheme">app.zikra.adhkar</string>
+</resources>

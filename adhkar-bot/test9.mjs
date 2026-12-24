@@ -1,0 +1,15 @@
+process.env.BOT_TOKEN='x'; process.env.ADMIN_ID='7'; process.env.WEBHOOK_SECRET='sec';
+const h=(await import('./api/app.js')).default;
+const call=async b=>{let out;const res={setHeader(){},status(c){this.c=c;return this},json(o){out=o},end(){}};await h({method:'POST',body:b},res);return out};
+const r=await call({op:'register',lang:'ar'}); console.log('reg',r.ok,String(r.uid).length);
+const A={uid:r.uid,token:r.token,lang:'ar'};
+const show=(n,o)=>console.log(n,o.ok,(o.events||[]).map(e=>e.t+':'+(e.text||e.title||'').replace(/\n/g,' ').slice(0,50)+(e.kb?.inline?' [kb '+e.kb.inline.flat().length+']':e.kb?.reply?' [reply]':'')).join(' | ')||o.error);
+show('bad',await call({op:'msg',uid:r.uid,token:'x',text:'/start'}));
+show('start',await call({...A,op:'msg',text:'/start'}));
+show('loc',await call({...A,op:'loc',lat:30.0444,lon:31.2357}));
+show('times',await call({...A,op:'cb',data:'times',mid:5}));
+show('quran',await call({...A,op:'cb',data:'q:menu',mid:6}));
+show('contact',await call({...A,op:'cb',data:'contact',mid:7}));
+show('audio',await call({...A,op:'cb',data:'q:au:1',mid:8}));
+show('msg',await call({...A,op:'msg',text:'/ayah 112:1'}));
+const s=await call({...A,op:'sync'}); console.log('sync',s.ok,s.user,s.notifs?.length,s.notifs?.slice(0,3).map(n=>new Date(n.at).toISOString().slice(5,16)+' '+n.title+' | '+n.body.slice(0,30)));
